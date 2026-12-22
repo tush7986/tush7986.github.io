@@ -1,0 +1,12 @@
+---
+pagination:
+  data: collections.topicList
+  size: 1
+  alias: topic
+  addAllPagesToCollections: true
+permalink: "/topics/{{ topic | slugify }}/"
+eleventyComputed:
+  title: "{{ topic | capitalize }} posts"
+---
+{% extends "base.njk" %}
+{% block main %}{% set list = collections[topic] or [] %}{% include "post-list.njk" %}{% endblock %}

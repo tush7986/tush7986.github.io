@@ -1,0 +1,17 @@
+{% extends "base.njk" %}
+{% block masthead %}
+<h1>{{ title }}</h1>
+<p class="meta"><time datetime="{{ page.date | isoDate }}">{{ page.date | readableDate }}</time>
+{% for tag in tags | topics %}<a href="/topics/{{ tag | slugify }}/">{{ tag }}</a>{% endfor %}
+{% if draft %}<strong>Draft, not published</strong>{% endif %}</p>
+{% endblock %}
+{% block main %}
+{% if cover %}<img class="cover" src="{{ cover }}" alt="{{ coverAlt }}" loading="eager">{% endif %}
+<article class="prose">{{ content | safe }}</article>
+{% set newer = collections.posts | getNextCollectionItem(page) %}
+{% set older = collections.posts | getPreviousCollectionItem(page) %}
+{% if newer or older %}<nav class="more" aria-label="More posts">
+  {% if older %}<a href="{{ older.url }}"><span>Older</span>{{ older.data.title }}</a>{% endif %}
+  {% if newer %}<a href="{{ newer.url }}"><span>Newer</span>{{ newer.data.title }}</a>{% endif %}
+</nav>{% endif %}
+{% endblock %}

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="{{ site.language }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% set pageTitle = (title + " | " + site.name) if title else site.name %}
+  <title>{{ pageTitle }}</title>
+  <meta name="description" content="{{ description or site.description }}">
+  <link rel="canonical" href="{{ page.url | absolute }}">
+  <meta property="og:title" content="{{ title or site.name }}">
+  <meta property="og:description" content="{{ description or site.description }}">
+  <meta property="og:url" content="{{ page.url | absolute }}">
+  <meta property="og:type" content="{{ 'article' if isPost else 'website' }}">
+  {% if cover %}<meta property="og:image" content="{{ cover | shareImage }}">
+  <meta name="twitter:card" content="summary_large_image">{% endif %}
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/atom+xml" title="{{ site.name }}" href="/feed.xml">
+  <link rel="preload" href="/fonts/heading.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/body.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <nav class="menu" aria-label="Main">
+    {% for item in menu %}<a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}><svg viewBox="0 0 24 24" aria-hidden="true">{{ item.icon | safe }}</svg><span>{{ item.label }}</span></a>
+    {% endfor %}
+  </nav>
+  <header class="band">
+    <div class="wrap masthead">
+      {% if page.url == "/" %}<p class="name">{{ site.name }}</p>{% else %}<p class="name"><a href="/">{{ site.name }}</a></p>{% endif %}
+      {% block masthead %}<h1>{{ title }}</h1>{% endblock %}
+    </div>
+  </header>
+  <main id="main" class="wrap">{% block main %}{{ content | safe }}{% endblock %}</main>
+  <footer class="wrap footer">
+    <span>© {{ site.name }}</span>
+    {% for link in site.links %}{% if link.url %}<a href="{{ link.url }}" rel="me">{{ link.label }}</a>{% endif %}{% endfor %}
+    <a href="/feed.xml">RSS</a>
+  </footer>
+</body>
+</html>

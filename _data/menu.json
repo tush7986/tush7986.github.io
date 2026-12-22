@@ -1,0 +1,7 @@
+[
+  { "label": "Home", "url": "/", "icon": "<path d='M4 11.5 12 4l8 7.5M6 10v10h12V10M10 20v-6h4v6'/>" },
+  { "label": "Tech", "url": "/topics/tech/", "icon": "<path d='m8 7-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14'/>" },
+  { "label": "Personal", "url": "/topics/personal/", "icon": "<circle cx='12' cy='12' r='9'/><path d='m15.5 8.5-2 5-5 2 2-5z'/>" },
+  { "label": "Photos", "url": "/photos/", "icon": "<path d='M3 8h4l2-3h6l2 3h4v11H3z'/><circle cx='12' cy='13' r='3.5'/>" },
+  { "label": "About", "url": "/about/", "icon": "<circle cx='12' cy='8' r='4'/><path d='M4 21c0-4.5 3.5-7 8-7s8 2.5 8 7'/>" }
+]

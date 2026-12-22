@@ -1,0 +1,21 @@
+---
+title: Photos
+description: Photos from trips, food spots and bike rides.
+---
+{% extends "base.njk" %}
+{% block main %}
+{% if collections.photos.length %}
+<h2 class="section">Recent photos</h2>
+<ul class="strip" tabindex="0" aria-label="Recent photos, scroll sideways for more">
+  {% for photo in collections.photos %}{% if loop.index <= 20 %}<li><a href="{{ photo.post.url }}"><img src="{{ photo.src }}" alt="{{ photo.alt }}" sizes="20rem"></a></li>{% endif %}{% endfor %}
+</ul>
+{% set stories = collections.posts | withCover | reverse %}
+{% if stories.length %}<h2 class="section">Stories</h2>
+<ul class="cards">
+  {% for post in stories %}<li><a href="{{ post.url }}">
+    <img src="{{ post.data.cover }}" alt="">
+    <span class="caption"><strong>{{ post.data.title }}</strong>{{ post.date | readableDate }}</span>
+  </a></li>{% endfor %}
+</ul>{% endif %}
+{% else %}<p>Photos from my trips, food stops and bike rides will appear here.</p>{% endif %}
+{% endblock %}

@@ -1,0 +1,11 @@
+{
+  "name": "Tushar Patel",
+  "tagline": "I build software for a living and explore for fun.",
+  "description": "Tushar Patel writes about software, travel, food and bike rides from Vadodara, India.",
+  "url": "https://tzmh.in",
+  "language": "en",
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/tush7986" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/tushar-patel-a0222743" }
+  ]
+}

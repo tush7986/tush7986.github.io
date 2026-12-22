@@ -1,0 +1,3 @@
+{% extends "base.njk" %}
+{% block masthead %}<h1 class="intro">{{ site.tagline }}</h1>{% endblock %}
+{% block main %}{% set list = collections.posts %}{% include "post-list.njk" %}{% endblock %}

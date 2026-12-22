@@ -1,0 +1,7 @@
+{% extends "base.njk" %}
+{% block main %}
+<div class="{{ 'with-photo' if photo }}">
+  {% if photo %}<img class="photo" src="{{ photo }}" alt="{{ photoAlt }}" sizes="16rem" loading="eager">{% endif %}
+  <div class="prose">{{ content | safe }}</div>
+</div>
+{% endblock %}
