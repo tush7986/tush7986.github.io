@@ -3,7 +3,6 @@ title: How this blog works
 date: 2026-12-23
 description: No server and no database. Two diagrams show how a text file on my laptop becomes a page on tzmh.in.
 tags: [tech]
-draft: true
 ---
 
 I built this blog with help from Claude, and one of my first questions was: do I need a server for this? The answer was no, and these two diagrams show why.
