@@ -17,14 +17,12 @@ The best part was simply riding while the sun came up. That is the joy of starti
 
 At Galteshwar, we stopped on a low bridge with old concrete posts along both sides. There were rocks, grass and still water all around us, and the bikes stood in a long line in the morning light. Of course, we took photos.
 
-![Tushar with the Triumph parked on the bridge in golden morning light](/images/bike-ride/bike-on-the-bridge.jpg)
-
 A breakfast ride has to end with breakfast, and ours ended with Vadodara's favourite: Sev Usal.
 
 ## The ride at a glance
 
 - **Start:** Vadodara
 - **Towards:** Galteshwar Mahadev Temple, near Dakor
-- **Distance:** around 150 km in all
-- **Best time:** early enough to ride through the sunrise
+- **Distance:** Around 150 km in all
+- **Best time:** Early enough to ride through the sunrise
 - **Breakfast:** Sev Usal
