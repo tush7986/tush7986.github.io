@@ -3,10 +3,9 @@ title: Tool, Skill, connector, MCP? Claude terms in plain words
 date: 2026-12-29
 description: Seven Claude terms that are easy to mix up, one example that uses them all, and what an agent looks like in code.
 tags: [tech]
-draft: true
 ---
 
-Tool, Skill, connector, plugin, agent. When you start building with Claude, these words arrive all at once, and they sound alike. I have a glossary of 65 terms from two courses, Claude 101 and Claude Platform 101. These are the ones I think are worth getting straight first.
+Tool, Skill, connector, plugin, agent. When you start building with Claude, these words arrive all at once, and they sound alike. So when I took two of Anthropic's courses, Claude 101 and Claude Platform 101, I wrote my own glossary along the way. It grew to 65 terms. These are the ones I think are worth getting straight first.
 
 ## Seven terms that are easy to mix up
 
