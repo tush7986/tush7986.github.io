@@ -3,7 +3,6 @@ title: "Claude Code in Action: from single prompts to longer runs"
 date: 2026-12-30
 description: What I took from Anthropic's Claude Code in Action course, including where each rule belongs, a hook that won't let Claude stop on failing tests, and what to check afterwards.
 tags: [tech]
-draft: true
 ---
 
 After [sorting out the vocabulary](/posts/claude-terms-in-plain-words/), I took one more of Anthropic's courses: [Claude Code in Action](https://academy.claude.com/courses/claude-code-in-action). It is for people who already give Claude Code single prompts and want to hand it longer work. I finished it, [earned the badge](https://academy.claude.com/badges/cfb84109-eba1-4ba4-b919-33be96ff10e8), and turned my notes into a cheat sheet.
