@@ -8,8 +8,6 @@ draft: true
 
 After [sorting out the vocabulary](/posts/claude-terms-in-plain-words/), I took one more of Anthropic's courses: [Claude Code in Action](https://academy.claude.com/courses/claude-code-in-action). It is for people who already give Claude Code single prompts and want to hand it longer work. I finished it, [earned the badge](https://academy.claude.com/badges/cfb84109-eba1-4ba4-b919-33be96ff10e8), and turned my notes into a cheat sheet.
 
-If I had to keep one line from it, it would be this: **the less you watched, the more you check.**
-
 ## Steer before it drifts
 
 These are the controls I noted for a long session:
